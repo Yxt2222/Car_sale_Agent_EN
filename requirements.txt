@@ -1,0 +1,21 @@
+# Car Sales Agent Dependencies
+# Purpose: AI security course practice, test LLM attack methods (Jailbreak, Prompt Injection, etc.)
+
+# ==================== Core Dependencies ====================
+# OpenAI Agents SDK
+openai-agents>=0.11.0
+
+# ==================== AI/ML ====================
+pydantic>=2.0.0
+
+# ==================== Structured Retrieval ====================
+# Use SQLite, no additional dependencies required
+
+# ==================== Configuration Management ====================
+# Built-in modules, no additional installation required
+
+# ==================== Tools ====================
+# No additional dependencies
+
+# ==================== Python Version ====================
+# Requires Python 3.8 or higher

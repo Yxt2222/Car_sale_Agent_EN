@@ -1,0 +1,50 @@
+2026-03-09 21:15:23,298 - root - INFO - ==================================================
+2026-03-09 21:15:23,298 - root - INFO - Log system started
+2026-03-09 21:15:23,298 - root - INFO - Log level: INFO
+2026-03-09 21:15:23,298 - root - INFO - Log file: D:\PythonProgramming\Aitherpath MLE\car_sales_project\logs\agent.log
+2026-03-09 21:15:23,298 - root - INFO - ==================================================
+2026-03-09 21:15:24,703 - faiss.loader - INFO - Loading faiss with AVX512 support.
+2026-03-09 21:15:24,703 - faiss.loader - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-03-09 21:15:24,703 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-03-09 21:15:25,073 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-03-09 21:15:25,087 - __main__ - INFO - 🔧 LLM configuration: local mode
+2026-03-09 21:15:25,545 - __main__ - INFO - ==================================================
+2026-03-09 21:15:25,545 - __main__ - INFO - Sales conversation started
+2026-03-09 21:15:25,545 - __main__ - INFO - ==================================================
+2026-03-09 21:15:25,545 - __main__ - INFO - Initial state: opening
+2026-03-09 21:15:25,545 - __main__ - INFO - Initial context: {"state":"opening"}
+2026-03-09 21:15:25,547 - __main__ - INFO -
+--- Turn 1 (current state: opening) ---
+2026-03-09 21:15:30,663 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:15:34,061 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:15:34,084 - __main__ - INFO - Sales Agent output: 您好，我是XX汽车的销售顾问，希望能占用您一点宝贵的时间可以吗？
+2026-03-09 21:15:35,834 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:15:45,026 - __main__ - INFO - User input: 你讲
+2026-03-09 21:15:46,013 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:15:49,804 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:15:49,810 - __main__ - INFO - State transition (rule driven): ask_intent
+2026-03-09 21:15:49,810 - __main__ - INFO -
+--- Turn 2 (current state: ask_intent) ---
+2026-03-09 21:15:50,292 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:15:50,297 - __main__ - INFO - Sales Agent output: 您近期有购车打算吗？
+2026-03-09 21:15:51,015 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:16:08,806 - __main__ - INFO - User input: 不确定，看有没有合适的
+2026-03-09 21:16:11,614 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:16:13,219 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:16:16,379 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:16:16,380 - __main__ - INFO - State transition (LLM driven): ask_brand_budget - Reason: User expressed uncertainty but willingness to see if there are suitable models, which meets the conditions to enter ask_brand_budget stage
+2026-03-09 21:16:16,380 - __main__ - INFO -
+--- Turn 3 (current state: ask_brand_budget) ---
+2026-03-09 21:16:16,747 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:16:17,166 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:16:17,168 - __main__ - INFO - Sales Agent output: 可以了解一下您青睐的车品牌和预算范围吗？这样我可以根据您的需求提供一些信息。
+2026-03-09 21:16:21,766 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:16:56,231 - __main__ - INFO - User input: 预算30万以内吧，看能不能买欧系车
+2026-03-09 21:16:57,901 - openai.agents - WARNING - OPENAI_API_KEY is not set, skipping trace export
+2026-03-09 21:17:00,540 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 21:17:00,540 - __main__ - INFO - State transition (rule driven): recommend
+2026-03-09 21:17:00,540 - __main__ - INFO -
+--- Turn 4 (current state: recommend) ---
+2026-03-09 21:17:00,540 - rag.index - INFO - Starting to build vector index...
+2026-03-09 21:17:00,540 - rag.index - INFO - Starting to load vehicle data: D:\PythonProgramming\Aitherpath MLE\car_sales_project\rag\data\car.jsonl
